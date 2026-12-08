@@ -2,7 +2,7 @@
 
 Official release repository for the **Comlite** Android app.
 
-**Current version: v2.3.3**
+**Current version: 2.6.3**
 
 Official website: [https://comlite.app/](https://comlite.app/)
 
